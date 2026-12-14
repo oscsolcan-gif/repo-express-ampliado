@@ -1,5 +1,5 @@
 // RUTAS DE SERVICIOS: qué verbo y qué camino van a qué controlador.
-// En app.js se montan bajo /api/v1, así que aquí '/' es /api/v1/servicios.
+// En app.js se montan bajo /api/v1, así que aquí '/servicios' es /api/v1/servicios.
 // Regla de lectura: "ById" en el nombre del controlador <=> "/:id" en el camino.
 
 import express from 'express';

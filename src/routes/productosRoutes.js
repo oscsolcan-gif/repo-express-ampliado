@@ -1,4 +1,5 @@
-// RUTAS DE PRODUCTOS: por ahora solo traer todos. En app.js se montan bajo /api/v1.
+// RUTAS DE PRODUCTOS: solo traer todos. Hoy están desactivadas en app.js (línea comentada);
+// al activarlas, se montan bajo /api/v1.
 
 import express from 'express';
 import { getAllProducts } from '../controllers/productosController.js';

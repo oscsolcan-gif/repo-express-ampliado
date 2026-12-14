@@ -43,7 +43,7 @@ La base de **desarrollo** (local) y la de **producción** (Atlas) son distintas.
 | DELETE | `/api/v1/servicios/:id` | `deleteAServiceById` | 200 · 400 · 404 · 500 |
 | GET | `/api/v1/productos` | `getAllProducts` | **Desactivada** en `app.js` (hoy da 404). Al activarla: 200 (array) · 500 |
 
-Todas las respuestas son JSON con `ok` (`true` o `false`) y `msg`.
+Todas las respuestas son JSON con `ok` (`true` o `false`) y `msg`, salvo una: una ruta que no existe (por ejemplo, un PUT sin id) da el 404 del propio Express, en HTML. Un Body con el JSON mal escrito da **400** «El Body no es un JSON válido» (manejador de errores al final de `app.js`).
 
 ### Ejemplo de Body (POST y PUT, `raw` + JSON en Postman)
 
